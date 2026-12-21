@@ -15,7 +15,7 @@ Tiramisu Launcher est un launcher pour Minecraft Java. Ce dépôt sert à le té
 ## Télécharger
 
 <!-- attente -->
-> La première version à télécharger ici sera la 26.12.1. En attendant, passe par le [Discord](https://discord.gg/xxydU9yQ3z).
+> La 26.12.1 est là pour Windows. Les versions Mac et Linux arrivent.
 <!-- /attente -->
 
 Les fichiers sont dans les [releases](../../releases/latest).
@@ -55,7 +55,7 @@ Une faille de sécurité ne se poste pas en public, regarde [SECURITY.md](SECURI
 Tiramisu Launcher is a launcher for Minecraft Java: your instances, mods, servers and friends in one place. This repository is for downloads and bug reports. The source code is not here.
 
 <!-- attente -->
-- The first version available here will be 26.12.1. Until then, use the [Discord](https://discord.gg/xxydU9yQ3z).
+- 26.12.1 is available for Windows. The Mac and Linux versions are on their way.
 <!-- /attente -->
 - **Download:** get the file for your system from the [latest release](../../releases/latest): `x64-setup.exe` on Windows 10 or newer, `universal.dmg` on macOS 12 or newer, `x86_64.AppImage`, `.deb` or `.rpm` on 64-bit Linux.
 - **Windows** may show a warning. Click "More info", then "Run anyway".
