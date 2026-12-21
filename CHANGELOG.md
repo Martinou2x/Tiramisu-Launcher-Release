@@ -1,5 +1,54 @@
 # Nouveautés
 
+Minecraft Bedrock dans le launcher, un accueil que tu ranges comme tu veux avec Café noir et Mascarpone, et des sons tout neufs.
+
+Publiée le 2026-12-21.
+
+## Minecraft Bedrock
+
+- Tu peux créer une instance Bedrock, en version normale ou en Preview. C'est sur Windows, et il te faut le jeu du Microsoft Store.
+- Chaque instance garde ses mondes et ses packs à part. Tu peux y copier tes mondes actuels et ajouter des packs.
+- Tes mondes d'origine sont mis de côté pendant que tu joues, et ils reviennent quand tu fermes le jeu.
+- C'est tout nouveau, dis-nous sur le Discord si quelque chose cloche.
+
+## Café noir et Mascarpone à ta façon
+
+- Tu choisis les blocs de l'accueil, leur ordre, et s'ils vont au milieu ou sur le côté. Ça se passe dans Paramètres › Accueil et menu, ou avec un clic droit sur un bloc.
+- La colonne de côté peut passer à gauche.
+- Les nouveautés du launcher s'affichent sur l'accueil, et tu peux les cacher.
+- La barre se met bien en haut, à gauche, à droite ou en bas.
+- Tu peux faire défiler le bandeau de tes instances toi-même.
+- « Créer une instance » reste là même quand un jeu tourne.
+
+## Créer une instance
+
+- La fenêtre est mieux rangée, et chaque loader a son icône.
+- Le bouton pour créer reste visible en bas, même sur un petit écran.
+
+## Lancer deux fois la même instance
+
+- La deuxième partie ne fait plus planter le jeu. Elle a son propre dossier, avec tes mondes, tes packs, tes mods et tes réglages.
+- Si tu as plusieurs comptes, tu choisis avec lequel tu la lances.
+
+## Pokes et sons
+
+- Tu peux couper les pokes dans Paramètres. Tes amis ne pourront plus t'en envoyer.
+- Les pokes et les invitations s'affichent sur ton écran quand le launcher est derrière ou réduit. Ça se coupe aussi.
+- Tous les sons ont été refaits, plus doux, au kalimba.
+
+## Sur Mac
+
+- Le launcher ne demande plus le mot de passe du trousseau. Ton Mac peut le demander une dernière fois après cette mise à jour, pour récupérer tes connexions.
+- Les boutons coupés et les menus trop serrés de Café noir et Mascarpone sont corrigés.
+- Une image d'instance qui ne charge pas est remplacée par son tiramisu, au lieu d'un point d'interrogation.
+
+## À savoir
+
+- Un compte hors ligne demande maintenant un compte Microsoft qui a Minecraft Java dans le launcher.
+- Le Discord du launcher a changé, c'est maintenant discord.gg/WVeqwdDcsJ.
+
+---
+
 Deux nouveaux thèmes qui changent tout le launcher, onze langues, une version Linux, et un launcher beaucoup plus léger pendant que tu joues.
 
 Publiée le 2026-12-21.
