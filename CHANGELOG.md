@@ -1,6 +1,6 @@
 # Nouveautés
 
-Deux nouveaux thèmes qui changent tout le launcher, une version Linux, et un launcher beaucoup plus léger pendant que tu joues.
+Deux nouveaux thèmes qui changent tout le launcher, onze langues, une version Linux, et un launcher beaucoup plus léger pendant que tu joues.
 
 Publiée le 2026-12-21.
 
@@ -27,6 +27,19 @@ Tous les anciens thèmes sont encore là et n'ont pas changé.
 - Il marche sur les PC 64 bits classiques. Prends l'AppImage, il se met à jour tout seul.
 - Il y a aussi un fichier .deb pour Ubuntu et Debian, et un .rpm pour Fedora. Ceux-là se mettent à jour à la main.
 - C'est la toute première version Linux, dis-nous sur le Discord si quelque chose cloche.
+
+## Onze langues
+
+- Le launcher parle français, anglais, espagnol, allemand, italien, néerlandais, polonais, portugais du Brésil, russe, turc et chinois simplifié.
+- Il démarre en anglais chez les nouveaux joueurs. Si tu l'avais déjà, il reste dans ta langue.
+- Tu la changes dans Paramètres › Général.
+
+## Au quotidien
+
+- Dans une instance, clique sur un mod, un pack ou un shader pour ouvrir sa page. Tu y vois sa description, ses versions, et tu peux le changer ou le retirer.
+- Une notif te propose de supprimer les instances que tu n'as jamais lancées ou que tu n'as pas touchées depuis 3 mois. Il y en a une par semaine au maximum, et tu peux la couper dans Paramètres › Général.
+- Tu choisis ce que Discord montre : l'instance, la version, le serveur, le temps de jeu, et si ça s'affiche aussi quand tu ne joues pas. Un aperçu te montre le résultat.
+- Le Wrapped est parti, avec ses trois badges.
 
 ## Plus léger
 
