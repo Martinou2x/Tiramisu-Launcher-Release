@@ -6,6 +6,10 @@ on:
         description: Version, par exemple 26.12.1
         required: true
         type: string
+      mac:
+        description: Construire aussi la version Mac
+        type: boolean
+        default: false
 permissions: {}
 concurrency:
   group: release
@@ -140,40 +144,11 @@ jobs:
           path: artifacts/linux-release/*
           if-no-files-found: error
           retention-days: 3
-  mac-programme:
-    needs: controle
-    runs-on: macos-26
-    timeout-minutes: 60
-    strategy:
-      matrix:
-        target: [aarch64-apple-darwin, x86_64-apple-darwin]
-    steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          repository: dinomatt37/tiramisu-launcher
-          ref: v${{ inputs.version }}
-          ssh-key: ${{ secrets.SOURCE_KEY }}
-          persist-credentials: false
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
-        with:
-          node-version: "24"
-      - run: rustup target add ${{ matrix.target }}
-      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6
-        with:
-          shared-key: mac-${{ matrix.target }}
-      - run: npm install --global pnpm@11.25.0
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @tiramisu/desktop tauri build --target ${{ matrix.target }} --no-bundle
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: mac-${{ matrix.target }}
-          path: target/${{ matrix.target }}/release/tiramisu-launcher
-          if-no-files-found: error
-          retention-days: 3
   mac:
-    needs: mac-programme
+    needs: controle
+    if: inputs.mac
     runs-on: macos-26
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -185,6 +160,9 @@ jobs:
         with:
           node-version: "24"
       - run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6
+        with:
+          shared-key: mac
       - run: npm install --global pnpm@11.25.0
       - run: pnpm install --frozen-lockfile
       - name: Licences
@@ -195,19 +173,7 @@ jobs:
           pnpm licenses list --prod --json > artifacts/node-licenses-raw.json
           cargo metadata --locked --format-version 1 --filter-platform aarch64-apple-darwin > artifacts/native-metadata.json
           node scripts/license-notices.mjs
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
-        with:
-          pattern: mac-*-apple-darwin
-          path: artifacts/mac
-      - name: Une seule app pour tous les Mac
-        run: |
-          set -euo pipefail
-          out=target/universal-apple-darwin/release
-          mkdir -p "$out"
-          lipo -create artifacts/mac/*/tiramisu-launcher -output "$out/tiramisu-launcher"
-          chmod +x "$out/tiramisu-launcher"
-          lipo "$out/tiramisu-launcher" -verify_arch arm64 x86_64
-      - run: pnpm --filter @tiramisu/desktop tauri bundle --target universal-apple-darwin
+      - run: pnpm --filter @tiramisu/desktop tauri build --target universal-apple-darwin
         env:
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
@@ -219,6 +185,7 @@ jobs:
           out=artifacts/macos-release
           bundle=target/universal-apple-darwin/release/bundle
           mkdir -p "$out"
+          lipo "$bundle/macos/Tiramisu Launcher.app/Contents/MacOS/"* -verify_arch arm64 x86_64
           codesign --verify --deep --strict "$bundle/macos/Tiramisu Launcher.app"
           cp "$bundle"/dmg/*.dmg "$out/Tiramisu-Launcher_${VERSION}_universal.dmg"
           cp "$bundle/macos/Tiramisu Launcher.app.tar.gz" "$out/Tiramisu-Launcher_${VERSION}_universal.app.tar.gz"
@@ -231,6 +198,7 @@ jobs:
           retention-days: 3
   publier:
     needs: [windows, linux, mac]
+    if: ${{ !cancelled() && needs.windows.result == 'success' && needs.linux.result == 'success' && (needs.mac.result == 'success' || !inputs.mac) }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -261,11 +229,12 @@ jobs:
           name: linux
           path: artifacts/linux-release
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        if: inputs.mac
         with:
           name: mac
           path: artifacts/macos-release
-      - run: node scripts/release-manifest.mjs
-      - run: node outils/scripts/publish-public.mjs "v$VERSION" --signed
+      - run: node outils/scripts/release-manifest.mjs ${{ !inputs.mac && '--without-mac' || '' }}
+      - run: node outils/scripts/publish-public.mjs "v$VERSION" --signed ${{ !inputs.mac && '--without-mac' || '' }}
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ inputs.version }}
