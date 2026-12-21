@@ -243,4 +243,5 @@ jobs:
         env:
           DISCORD_RELEASE_WEBHOOK: ${{ secrets.DISCORD_RELEASE_WEBHOOK }}
           VERSION: ${{ inputs.version }}
-        run: node scripts/discord-release.mjs "v$VERSION"
+          RELEASE_NOTE: ${{ !inputs.mac && 'Pour Windows et Linux. La version Mac arrive plus tard.' || '' }}
+        run: node outils/scripts/discord-release.mjs "v$VERSION"

@@ -1,0 +1,33 @@
+name: Annoncer une version sur Discord
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, par exemple 26.12.1
+        required: true
+        type: string
+      note:
+        description: Une phrase en plus, facultative
+        type: string
+permissions: {}
+jobs:
+  annonce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      DISCORD_RELEASE_WEBHOOK: ${{ secrets.DISCORD_RELEASE_WEBHOOK }}
+      RELEASE_NOTE: ${{ inputs.note }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - run: test -n "$DISCORD_RELEASE_WEBHOOK"
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: dinomatt37/tiramisu-launcher
+          ref: main
+          ssh-key: ${{ secrets.SOURCE_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: "24"
+      - run: test "$(node -p "require('./package.json').version")" = "$VERSION"
+      - run: node scripts/discord-release.mjs "v$VERSION"
