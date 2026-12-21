@@ -23,7 +23,11 @@ jobs:
     env:
       SOURCE: ${{ secrets.SOURCE_KEY }}
       SIGN: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+      CURSEFORGE: ${{ secrets.TIRAMISU_CURSEFORGE_KEY }}
+      GH_TOKEN: ${{ github.token }}
       VERSION: ${{ inputs.version }}
+    permissions:
+      contents: read
     steps:
       - shell: bash
         run: |
@@ -31,6 +35,10 @@ jobs:
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Version attendue : 26.12.1"; ok=false; }
           [ -n "$SOURCE" ] || { echo "::error::Il manque la cle SOURCE_KEY"; ok=false; }
           [ -n "$SIGN" ] || { echo "::error::Il manque la cle TAURI_SIGNING_PRIVATE_KEY"; ok=false; }
+          [ -n "$CURSEFORGE" ] || { echo "::error::Il manque la cle TIRAMISU_CURSEFORGE_KEY"; ok=false; }
+          for page in terms privacy notice; do
+            gh api "repos/$GITHUB_REPOSITORY/contents/legal/$page.fr.md" --silent || { echo "::error::Il manque legal/$page.fr.md"; ok=false; }
+          done
           $ok
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -68,6 +76,7 @@ jobs:
           node scripts/license-notices.mjs
       - run: pnpm build:windows
         env:
+          TIRAMISU_CURSEFORGE_KEY: ${{ secrets.TIRAMISU_CURSEFORGE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -108,6 +117,7 @@ jobs:
           node scripts/license-notices.mjs
       - run: pnpm --filter @tiramisu/desktop tauri build
         env:
+          TIRAMISU_CURSEFORGE_KEY: ${{ secrets.TIRAMISU_CURSEFORGE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
       - name: Ranger les fichiers
@@ -175,6 +185,7 @@ jobs:
           node scripts/license-notices.mjs
       - run: pnpm --filter @tiramisu/desktop tauri build --target universal-apple-darwin
         env:
+          TIRAMISU_CURSEFORGE_KEY: ${{ secrets.TIRAMISU_CURSEFORGE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
       - name: Ranger les fichiers

@@ -5,7 +5,7 @@
   <a href="../../releases/latest"><b>Télécharger</b></a> ·
   <a href="CHANGELOG.md"><b>Nouveautés</b></a> ·
   <a href="../../issues/new/choose"><b>Signaler un bug</b></a> ·
-  <a href="https://discord.gg/xxydU9yQ3z"><b>Discord</b></a>
+  <a href="https://discord.gg/WVeqwdDcsJ"><b>Discord</b></a>
 </p>
 
 ![Le launcher avec le thème Café noir](images/cafe-noir.png)
@@ -44,7 +44,7 @@ Le fichier `SHA256SUMS.txt` de chaque release permet de vérifier que ton télé
 
 ## Un bug ou une idée ?
 
-Ouvre une [issue](../../issues/new/choose) : le formulaire te demande juste ce qu'il faut. Pour une question ou un coup de main, passe plutôt sur le [Discord](https://discord.gg/xxydU9yQ3z).
+Ouvre une [issue](../../issues/new/choose) : le formulaire te demande juste ce qu'il faut. Pour une question ou un coup de main, passe plutôt sur le [Discord](https://discord.gg/WVeqwdDcsJ).
 
 Une faille de sécurité ne se poste pas en public, regarde [SECURITY.md](SECURITY.md).
 
@@ -61,7 +61,7 @@ Tiramisu Launcher is a launcher for Minecraft Java: your instances, mods, server
 - **Windows** may show a warning. Click "More info", then "Run anyway".
 - **macOS** asks you to confirm the first opening in System Settings › Privacy & Security.
 - **Bugs and ideas:** open an [issue](../../issues/new/choose), in French or English.
-- **Questions:** join the [Discord](https://discord.gg/xxydU9yQ3z).
+- **Questions:** join the [Discord](https://discord.gg/WVeqwdDcsJ).
 
 ---
 
