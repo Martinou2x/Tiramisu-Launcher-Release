@@ -1,0 +1,63 @@
+name: Bug
+description: Quelque chose ne marche pas / Something is broken
+labels: ["bug", "à trier"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tu peux écrire en français ou en anglais. Cette page est publique : retire tes adresses, mots de passe et jetons des journaux avant de les coller.
+        French or English is fine. This page is public: remove addresses, passwords and tokens from logs before pasting them.
+  - type: textarea
+    id: what
+    attributes:
+      label: Que se passe-t-il ? / What happens?
+      placeholder: Quand je clique sur Jouer, rien ne se passe.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Comment le refaire ? / How to reproduce it?
+      placeholder: |
+        1. J'ouvre une instance
+        2. Je clique sur…
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version du launcher / Launcher version
+      description: Paramètres › À propos / Settings › About
+      placeholder: 26.12.1
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Système / System
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Minecraft et loader, si ça concerne le jeu / Minecraft and loader, if it's about the game
+      placeholder: 1.21.4 Fabric
+  - type: textarea
+    id: logs
+    attributes:
+      label: Journaux ou captures / Logs or screenshots
+      description: Tu peux glisser des fichiers ici. / You can drop files here.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Avant d'envoyer / Before you send
+      options:
+        - label: J'ai la dernière version. / I have the latest version.
+          required: true
+        - label: J'ai cherché si ce bug est déjà signalé. / I checked it isn't already reported.
+          required: true

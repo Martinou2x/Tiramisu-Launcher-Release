@@ -1,0 +1,20 @@
+name: Idée / Idea
+description: Quelque chose à ajouter ou à améliorer / Something to add or improve
+labels: ["idée", "à trier"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ton idée / Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: À quoi ça te servirait ? / What would you use it for?
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Image ou exemple / Picture or example
