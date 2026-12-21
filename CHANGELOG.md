@@ -1,5 +1,50 @@
 # Nouveautés
 
+Deux nouveaux thèmes qui changent tout le launcher, une version Linux, et un launcher beaucoup plus léger pendant que tu joues.
+
+Publiée le 2026-12-21.
+
+## Deux nouveaux thèmes
+
+Tu les trouves tout en haut de Paramètres › Apparence. Ils changent les couleurs, mais aussi la barre, l'accueil, les pages et les fenêtres.
+
+- **Café noir** : des tons café, des parts de tiramisu et un gros bouton Jouer au milieu de l'accueil.
+- **Mascarpone** : la disposition que tu connais, avec des couleurs à plat, des angles nets et des hexagones comme sur le logo.
+
+Avec ces deux thèmes :
+
+- Tu mets la barre en haut, à gauche, à droite ou en bas dans Paramètres › Accueil et menu. Tu peux aussi cacher les noms des pages.
+- Tes instances sans image ont chacune leur tiramisu, avec sa couleur.
+- L'accueil tient dans la fenêtre, sans défiler. Toutes tes instances passent dans un bandeau qui s'arrête quand tu mets la souris dessus.
+- Les filtres des instances et des screenshots sont sur le côté, avec les vraies icônes des loaders.
+- Tu changes de compte directement depuis l'accueil, et tes amis s'ouvrent depuis n'importe quelle page.
+- Le Musée s'appelle Screenshots.
+
+Tous les anciens thèmes sont encore là et n'ont pas changé.
+
+## Le launcher arrive sur Linux
+
+- Il marche sur les PC 64 bits classiques. Prends l'AppImage, il se met à jour tout seul.
+- Il y a aussi un fichier .deb pour Ubuntu et Debian, et un .rpm pour Fedora. Ceux-là se mettent à jour à la main.
+- C'est la toute première version Linux, dis-nous sur le Discord si quelque chose cloche.
+
+## Plus léger
+
+- Le launcher utilise environ quatre fois moins de processeur quand il est ouvert sans rien faire.
+- Pendant que tu joues, sa partie qui surveille le jeu prend environ 1 % d'un cœur, contre 7 à 16 % avant.
+- Il prend un peu moins de mémoire.
+- Les pages, les fenêtres et les styles d'icônes se chargent seulement quand tu en as besoin.
+- Les gros fichiers sont vérifiés petit bout par petit bout, sans remplir la mémoire.
+- Les longues consoles de jeu et de serveur arrivent par paquets.
+- Quand le launcher est en arrière-plan, un poke peut mettre jusqu'à 24 secondes à arriver.
+
+## À savoir
+
+- Les versions portent maintenant l'année et le mois. La 26.12.1 est la première de décembre 2026.
+- Windows peut afficher un avertissement à l'installation. Clique sur « Informations complémentaires », puis « Exécuter quand même ».
+
+---
+
 On répare la 1.0.4 : le launcher s'affiche de nouveau sur macOS 12, et le jeu ne se fige plus quand tu rejoins un ami.
 
 Publiée le 2026-12-19.
