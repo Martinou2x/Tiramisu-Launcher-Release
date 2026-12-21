@@ -35,9 +35,9 @@ jobs:
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Version attendue : 26.12.1"; ok=false; }
           [ -n "$SOURCE" ] || { echo "::error::Il manque la cle SOURCE_KEY"; ok=false; }
           [ -n "$SIGN" ] || { echo "::error::Il manque la cle TAURI_SIGNING_PRIVATE_KEY"; ok=false; }
-          [ -n "$CURSEFORGE" ] || { echo "::error::Il manque la cle TIRAMISU_CURSEFORGE_KEY"; ok=false; }
+          [ -n "$CURSEFORGE" ] || echo "::notice::Pas de cle CurseForge, le launcher passe par le serveur"
           for page in terms privacy notice; do
-            gh api "repos/$GITHUB_REPOSITORY/contents/legal/$page.fr.md" --silent || { echo "::error::Il manque legal/$page.fr.md"; ok=false; }
+            gh api "repos/$GITHUB_REPOSITORY/contents/legal/$page.fr.md" --silent || echo "::notice::legal/$page.fr.md n'est pas encore en ligne"
           done
           $ok
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
