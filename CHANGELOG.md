@@ -1,5 +1,56 @@
 # Nouveautés
 
+Un nouvel accueil Café noir, plein de couleurs, plein de versions de Bedrock et un Tiramisu Client tout relooké.
+
+Publiée le 2026-12-22.
+
+## Tiramisu Client 0.4
+
+- Le client a un nouveau look, de l'écran titre au menu des modules. Tu as le choix entre 6 palettes, et l'ancien look est toujours là sous le nom Classique.
+- Tu peux changer de compte sans quitter le jeu. Clique sur ton pseudo en haut de l'écran titre, avec le launcher ouvert.
+- Le menu est plus simple, avec tes modules à gauche et les options de celui que tu choisis à droite.
+- Les aperçus montrent les vraies icônes d'armure, d'objets et d'effets.
+
+## Un nouvel accueil pour Café noir
+
+- Le bouton Jouer est au milieu, avec tes instances qui défilent en dessous.
+- Tu poses les widgets où tu veux autour. Il y a tes amis en ligne, ton temps de jeu, ton dernier screenshot, tes badges, ton serveur favori et d'autres.
+- Tu peux aussi poser l'icône d'une instance n'importe où sur l'accueil.
+- Tout se règle avec le bouton Personnaliser en haut, même la taille des barres et des images.
+
+## Plus de couleurs
+
+- Café noir, Mascarpone et le thème classique ont chacun leurs palettes, comme Matcha, Cerise ou Myrtille. Tu peux aussi faire tes propres couleurs.
+- Les thèmes sont mieux rangés dans Paramètres › Apparence.
+- Chaque instance sans image a son petit tiramisu d'une couleur différente.
+
+## Minecraft Bedrock
+
+- Tu choisis la version de ton instance Bedrock, des vieilles comme des récentes. Il te faut toujours le jeu du Microsoft Store.
+- Windows ne garde qu'une version à la fois. Le launcher met la bonne quand tu lances l'instance, et ça peut prendre plusieurs minutes.
+
+## Quand le jeu plante
+
+- L'onglet Journaux d'une instance te dit quels mods ont changé depuis la dernière partie qui marchait. Tu peux y revenir en un clic.
+- Le launcher peut chercher tout seul le mod qui fait planter. Il relance le jeu en coupant la moitié des mods jusqu'à le trouver, sans toucher à tes mondes.
+
+## Tes instances
+
+- Tes touches, ton FOV, ta souris et tes sons peuvent être les mêmes dans toutes les instances que tu coches. C'est dans Paramètres › Jeu.
+- Tu vois la place que prend chaque instance dans Paramètres, et tu peux vider ses vieux journaux.
+
+## Clavier et lecture
+
+- Tout le launcher s'utilise au clavier. Appuie sur F1 pour voir les raccourcis.
+- Une nouvelle page dans Paramètres permet d'avoir plus de contraste, des textes plus espacés et des notifications qui restent à l'écran.
+- Chaque langue a son drapeau dans le choix de la langue.
+
+## À savoir
+
+- La catégorie Profil n'est plus dans Paramètres. Pour modifier ton profil, clique sur ton compte puis sur « Voir le profil ».
+
+---
+
 Minecraft Bedrock dans le launcher, un accueil que tu ranges comme tu veux avec Café noir et Mascarpone, et des sons tout neufs.
 
 Publiée le 2026-12-21.
