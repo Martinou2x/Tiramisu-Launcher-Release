@@ -1,5 +1,43 @@
 # Nouveautés
 
+Partage tes instances en entier avec tes amis. Modrinth passe toujours avant CurseForge, et la communauté se connecte toute seule.
+
+Publiée le 2026-12-23.
+
+## Partager une instance
+
+- Quand un ami te partage une instance, tu vois d'abord ce qu'il y a dedans avec la version, les mods, les packs, les shaders et la taille.
+- Tu cliques sur Installer et la page de l'instance s'ouvre avec la progression.
+- Les packs de ressources, les shaders, les configs des mods et les fichiers ajoutés à la main se partagent aussi.
+- L'onglet Partage te montre ce que tes amis n'ont pas encore. Clique sur Envoyer quand tu es prêt, avec un petit mot si tu veux.
+- Tes amis reçoivent les mises à jour tout seuls. S'ils ont ajouté leurs propres mods, ils les gardent.
+- Tu vois qui est à jour, et tu peux retirer quelqu'un du partage.
+
+## Modrinth d'abord
+
+- Si un mod est sur Modrinth, c'est cette version qui s'installe, même quand tu cliques sur celle de CurseForge.
+- Les mods que CurseForge interdit de télécharger ailleurs ne s'affichent plus.
+
+## Communauté
+
+- Tu es connecté tout seul avec ton compte Minecraft, sans rien faire.
+- Il n'y a plus de liste de joueurs. Pour ajouter un ami, tape son pseudo exact.
+
+## Skins
+
+- Tourne, déplace et zoome ton personnage comme tu veux dans la page Skins.
+
+## Tiramisu Client 0.4.1
+
+- Le module musique détecte aussi Deezer.
+
+## À savoir
+
+- Tes amis doivent avoir cette version pour voir l'aperçu et la progression.
+- Le partage des packs, des shaders et des configs marchera dès que le serveur de la communauté sera à jour. En attendant, seuls les mods de Modrinth partent.
+
+---
+
 Un nouvel accueil Café noir, plein de couleurs, plein de versions de Bedrock et un Tiramisu Client tout relooké.
 
 Publiée le 2026-12-22.
