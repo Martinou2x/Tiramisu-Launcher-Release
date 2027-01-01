@@ -1,5 +1,15 @@
 # Nouveautés
 
+Les instances Fabric en 1.21.4 se lancent à nouveau.
+
+Publiée le 2027-01-01.
+
+## Réparé
+
+- Une instance Fabric en Minecraft 1.21.4 plantait dès le lancement avec les dernières versions de Fabric. C'est réglé, et tu n'as pas besoin de la réinstaller.
+
+---
+
 Partage tes instances en entier avec tes amis. Modrinth passe toujours avant CurseForge, et la communauté se connecte toute seule.
 
 Publiée le 2026-12-23.
